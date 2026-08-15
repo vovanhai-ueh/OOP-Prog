@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace OOP_Prog
+namespace OOP_Prog.Session_01
 {
     internal class GuessingGame
     {
