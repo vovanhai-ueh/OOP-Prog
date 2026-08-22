@@ -9,7 +9,7 @@
         return a - b;
     }
 
-    private static void Main(string[] args)
+    private static void Main1(string[] args)
     {
         Console.WriteLine("Hello, World!");
     }
