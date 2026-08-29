@@ -110,14 +110,19 @@ namespace OOP_Prog.session_04
 
         public override bool Equals(object? obj)
         {
-            ///? based on class id
-            return base.Equals(obj);
+            if (obj == null) return false; 
+            if (ReferenceEquals(this, obj)) return true;
+            if (obj is Clazz other)
+            {
+                return this.ClassId.Equals(other.ClassId);
+            }
+            return false;
         }
         public override int GetHashCode()
         {
             ///? based on class id
             /////???
-            return base.GetHashCode();
+            return this.GetHashCode();
         }
         public override string ToString()
         {
