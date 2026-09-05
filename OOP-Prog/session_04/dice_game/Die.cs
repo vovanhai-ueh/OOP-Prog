@@ -1,10 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace OOP_Prog.session_04
+﻿
+namespace OOP_Prog.session_04.dice_game
 {
-    internal class Die
+    public class Die
     {
         //data fields
         private byte face;
