@@ -6,11 +6,7 @@
     <RootNamespace>OOP_Prog</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <StartupObject>OOP_Prog.session_04.dice_game.DoXiNgau</StartupObject>
+    <StartupObject>OOP_Prog.session_07.ex02.LibraryUEH</StartupObject>
   </PropertyGroup>
-
-  <ItemGroup>
-    <Folder Include="session_05\" />
-  </ItemGroup>
 
 </Project>
